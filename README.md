@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DevShare
 
 Welcome to DevShare, a social network designed for developers to showcase their work, connect with peers, and discover inspiring new projects.
@@ -29,6 +28,3 @@ This is a Next.js application. To get it running locally:
     ```
 
 The application will be available at `http://localhost:9002`. The main page is located at `src/app/page.tsx`.
-=======
-# REELDEV
->>>>>>> bef97c84759fba6404fbaf63250e6a6b073c6a52
