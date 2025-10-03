@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "Video demo of a sleek to-do list application.",
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "imageHint": "app interface"
+    },
+    {
+      "id": "project-2",
+      "description": "Gameplay footage of a retro pixel art game.",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "pixel art"
+    },
+    {
+      "id": "project-3",
+      "description": "A walkthrough of a data visualization dashboard.",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "dashboard chart"
+    },
+    {
+      "id": "project-4",
+      "description": "Demonstration of a mobile weather app UI.",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-5",
+      "description": "Live preview of a personal blog website.",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "website design"
+    },
+    {
+      "id": "project-6",
+      "description": "A machine learning model identifying objects in real-time.",
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "imageHint": "machine learning"
+    },
+    {
+      "id": "user-1",
+      "description": "Avatar for Jane Doe",
+      "imageUrl": "https://picsum.photos/seed/101/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "Avatar for John Smith",
+      "imageUrl": "https://picsum.photos/seed/102/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "Avatar for Alex Ray",
+      "imageUrl": "https://picsum.photos/seed/103/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
+}
